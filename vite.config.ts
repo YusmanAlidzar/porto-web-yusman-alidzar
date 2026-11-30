@@ -10,6 +10,7 @@ export default defineConfig({
         tugas: 'tugas.html',
         tugas6: 'tugas-6.html',
         tugas7: 'tugas-7.html',
+        tugas8: 'tugas-8.html',
       },
     },
   },

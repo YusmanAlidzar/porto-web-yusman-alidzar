@@ -35,6 +35,7 @@ export function WikiLayout({ children, studentName, studentNim }: WikiLayoutProp
           <a href="./tugas.html" className="nav-link">Katalog Tugas</a>
           <a href="./tugas-6.html" className="nav-link">Tugas 6 (TS &amp; Vite)</a>
           <a href="./tugas-7.html" className="nav-link active">Tugas 7 (React UI)</a>
+          <a href="./tugas-8.html" className="nav-link">Tugas 8 (React API)</a>
 
           <div className="nav-section">Kontak &amp; Pranala</div>
           <a
@@ -63,6 +64,7 @@ export function WikiLayout({ children, studentName, studentNim }: WikiLayoutProp
                 <a href="./tugas.html" className="wiki-tab">Katalog Tugas</a>
                 <a href="./tugas-6.html" className="wiki-tab">Aplikasi Tugas 6</a>
                 <a href="./tugas-7.html" className="wiki-tab active">Aplikasi Tugas 7 (React)</a>
+                <a href="./tugas-8.html" className="wiki-tab">Aplikasi Tugas 8</a>
               </div>
               <div className="wiki-tab-meta">React + Vite + TypeScript</div>
             </div>
