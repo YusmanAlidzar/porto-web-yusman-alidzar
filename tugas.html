@@ -20,19 +20,29 @@
 
 <body>
 
+  <header class="wiki-header">
+    <a href="./index.html" class="wiki-brand">
+      <img src="./assets/img/logo.png" alt="Logo Yusman Alidzar Abdulah" class="site-logo">
+      <div>
+        <div class="wiki-wordmark">YUSMANPEDIA</div>
+        <div class="wiki-tagline">Ensiklopedia Portofolio &amp; Tugas Pengembangan Aplikasi Web</div>
+      </div>
+    </a>
+    <div class="wiki-header-meta">
+      <span>Bahasa Indonesia</span>
+      <a href="https://github.com/YusmanAlidzar" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </header>
+
   <div class="layout">
     <!-- Sidebar Navigation -->
     <nav class="sidebar" aria-label="Main Navigation">
-      <div style="margin-bottom: 2rem;">
-        <img src="./assets/img/logo.png" alt="Logo" class="site-logo" style="margin-bottom: 0.5rem;">
-        <div style="font-family: var(--font-serif); font-weight: bold;">MENU UTAMA</div>
-      </div>
+      <div class="nav-section">Navigasi</div>
+      <a href="./index.html" class="nav-link">Halaman Utama (Profil)</a>
+      <a href="./tugas.html" class="nav-link active">Katalog Tugas</a>
+      <a href="./tugas-6.html" class="nav-link">Tugas 6 (TS &amp; Vite)</a>
 
-      <div class="nav-section" style="font-family: var(--font-serif); font-weight: bold;">Halaman:</div>
-      <a href="./index.html" class="nav-link">| Profil Diri</a>
-      <a href="./tugas.html" class="nav-link active">| Katalog Tugas</a>
-
-      <div class="nav-section" style="font-family: var(--font-serif); font-weight: bold;">Contact:</div>
+      <div class="nav-section">Kontak &amp; Pranala</div>
       <a href="https://github.com/YusmanAlidzar" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
       <a href="https://www.instagram.com/yusman_alidzar/" target="_blank" rel="noopener noreferrer"
         class="nav-link">Instagram</a>
@@ -40,32 +50,40 @@
 
     <!-- Main Content -->
     <main class="main-content">
+      <div class="main-inner">
 
-      <header>
-        <a href="./index.html" class="site-title">
-          <img src="./assets/img/logo.png" alt="Logo Yusman Alidzar Abdulah" class="site-logo">
-          YUSMAN ALIDZAR ABDULAH
-        </a>
-      </header>
+        <div class="wiki-tabs" role="navigation" aria-label="Tab Halaman">
+          <div class="wiki-tab-group">
+            <a href="./index.html" class="wiki-tab">Artikel</a>
+            <a href="./tugas.html" class="wiki-tab active">Katalog Tugas</a>
+            <a href="./tugas-6.html" class="wiki-tab">Aplikasi Tugas 6</a>
+          </div>
+          <div class="wiki-tab-meta">Indeks Tugas Mata Kuliah</div>
+        </div>
 
-      <article>
-        <h1>Katalog Tugas</h1>
-        <p>Berikut adalah daftar tugas untuk mata kuliah Pengembangan Aplikasi Web yang telah dikerjakan dan
-          didokumentasikan.</p>
+        <article>
+          <h1>Katalog Tugas</h1>
+          <div class="site-sub">Dari Yusmanpedia, indeks resmi pengumpulan tugas Pengembangan Aplikasi Web</div>
 
-        <section>
-          <h2>Daftar Tugas</h2>
+          <div class="wiki-notice">
+            Halaman ini memuat daftar seluruh tugas praktikum dan perkuliahan mata kuliah
+            <strong>Pengembangan Aplikasi Web</strong> beserta tautan langsung ke demo dan laporan.
+          </div>
 
-          <table>
-            <thead>
-              <tr>
-                <th>Tugas</th>
-                <th>Status</th>
-                <th>Start Date</th>
-                <th>Due Date</th>
-                <th>Cute Off Date</th>
-              </tr>
-            </thead>
+          <section>
+            <h2>Daftar Tugas</h2>
+
+          <div class="table-responsive">
+            <table>
+              <thead>
+                <tr>
+                  <th>Tugas</th>
+                  <th>Status</th>
+                  <th>Start Date</th>
+                  <th>Due Date</th>
+                  <th>Cute Off Date</th>
+                </tr>
+              </thead>
             <tbody>
               <tr>
                 <td>
@@ -106,18 +124,45 @@
                 <td>18 Sep 2026 23:00 WIB</td>
                 <td>11 Jan 2027 23:00 WIB</td>
               </tr>
+              <tr>
+                <td>
+                  <strong>Tugas 6: Git, npm, TypeScript, Vite &amp; Environment Variables</strong><br>
+                  <span style="font-size: 0.85rem; color: var(--color-text-muted);">
+                    Aplikasi web pengelola daftar tugas kuliah menggunakan TypeScript dan Vite, dilengkapi konfigurasi
+                    <code>.env</code> serta penjelasan teknis mengenai Git, npm, TypeScript, Vite, dan peran
+                    compiler/transpiler/bundler.
+                    <br>
+                    <strong>Aplikasi Tugas 6:</strong> <a href="./tugas-6.html" class="nav-link">Buka Aplikasi Pengelola
+                      Tugas Kuliah</a>
+                  </span>
+                </td>
+                <td><span class="badge badge-selesai">Selesai</span></td>
+                <td>30 Nov 2026 01:00 WIB</td>
+                <td>-</td>
+                <td>-</td>
+              </tr>
             </tbody>
           </table>
-        </section>
+          </div>
+          </section>
 
-      </article>
+          <div class="catlinks">
+            <strong>Kategori:</strong>
+            <a href="./tugas.html">Katalog Tugas</a> |
+            <a href="./tugas-6.html">Tugas Pertemuan 6</a> |
+            <a href="./index.html">Portofolio</a>
+          </div>
 
-      <footer>
-        <p style="font-size: 0.75rem;">2026 © Yusman Alidzar Abdulah | Portofolio & Tugas-tugas Pengembangan Aplikasi
-          Web</p>
-      </footer>
+        </article>
 
+        <footer>
+          <p>2026 &copy; Yusman Alidzar Abdulah | Portofolio &amp; Tugas-tugas Pengembangan Aplikasi Web</p>
+        </footer>
+
+      </div>
     </main>
+  </div>
+</body>
   </div>
 </body>
 
