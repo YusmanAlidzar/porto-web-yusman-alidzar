@@ -413,6 +413,12 @@ footer {
   border-color: #F9E79F;
 }
 
+.badge-neutral {
+  background-color: var(--color-bg-table-head);
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
 /* Aplikasi Tugas Kuliah (Tugas 6) */
 .task-form {
   background-color: var(--color-bg-subtle);
@@ -441,7 +447,8 @@ footer {
 .form-field input[type="text"],
 .form-field input[type="date"],
 .form-field input[type="number"],
-.form-field select {
+.form-field select,
+.form-field textarea {
   padding: 0.4rem 0.55rem;
   border: 1px solid var(--color-border);
   border-radius: 2px;
@@ -452,7 +459,8 @@ footer {
 }
 
 .form-field input:focus,
-.form-field select:focus {
+.form-field select:focus,
+.form-field textarea:focus {
   outline: 2px solid var(--color-link);
   outline-offset: -1px;
 }
@@ -522,6 +530,35 @@ footer {
   margin-bottom: 0.75rem;
 }
 
+.filter-bar-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  margin-bottom: 0.75rem;
+}
+
+.filter-bar-wrap .filter-group {
+  margin-bottom: 0;
+}
+
+.search-input {
+  padding: 0.38rem 0.65rem;
+  border: 1px solid var(--color-border);
+  border-radius: 2px;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  min-width: 240px;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+.search-input:focus {
+  outline: 2px solid var(--color-link);
+  outline-offset: -1px;
+}
+
 .filter-btn.active {
   background-color: var(--color-link);
   border-color: var(--color-link);
@@ -561,6 +598,31 @@ footer {
   margin-bottom: 0.35rem;
 }
 
+/* Skill Catalog (Tugas 7 Profil Mahasiswa) */
+.skill-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+}
+
+.skill-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.65rem 0.8rem;
+  background-color: var(--color-bg-subtle);
+  border: 1px solid var(--color-border);
+}
+
+.skill-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.3rem;
+}
+
 /* Responsif */
 @media (max-width: 768px) {
   .wiki-header {
@@ -584,7 +646,8 @@ footer {
     padding: 1rem;
   }
 
-  .form-grid {
+  .form-grid,
+  .skill-list {
     grid-template-columns: 1fr;
   }
 

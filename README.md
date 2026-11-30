@@ -6,12 +6,13 @@ Web portofolio pribadi bergaya Wikipedia sekaligus hub pengumpulan tugas mata ku
 * **Portofolio Utama**: https://yusmanalidzar.me
 * **Katalog Tugas**: https://yusmanalidzar.me/tugas.html
 * **Aplikasi Tugas 6 (TypeScript + Vite)**: https://yusmanalidzar.me/tugas-6.html
+* **Aplikasi Tugas 7 (React Component-Based UI)**: https://yusmanalidzar.me/tugas-7.html
 
 ## Stack Teknologi
 
 - **Package Manager**: npm (`package.json`, `npm scripts`)
 - **Build Tool & Bundler**: Vite (Multi-Page Application)
-- **Bahasa**: TypeScript + HTML5 Semantik
+- **Bahasa & UI**: React (JSX/TSX), TypeScript, dan HTML5 Semantik
 - **Styling**: Vanilla CSS (gaya Wikipedia Vector)
 - **Environment Config**: `.env` & `.env.example` (`VITE_APP_NAME`, `VITE_APP_VERSION`, `VITE_APP_AUTHOR`)
 - **Hosting**: Vercel (auto-deploy dari GitHub)
@@ -23,6 +24,7 @@ Web portofolio pribadi bergaya Wikipedia sekaligus hub pengumpulan tugas mata ku
 | `index.html` | `/` atau `/index.html` | Profil diri / Biodata & Data Akademik |
 | `tugas.html` | `/tugas.html` | Katalog seluruh tugas matkul |
 | `tugas-6.html` | `/tugas-6.html` | Aplikasi Pengelola Daftar Tugas Kuliah (TypeScript + Vite) |
+| `tugas-7.html` | `/tugas-7.html` | Website Profil Mahasiswa Interaktif (React Component-Based UI) |
 
 ## Menjalankan Secara Lokal
 
