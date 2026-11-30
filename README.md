@@ -1,18 +1,47 @@
 # Yusman Alidzar Abdulah - Portofolio & Bank Tugas
 
-Web portofolio pribadi sekaligus hub pengumpulan tugas mata kuliah **Pengembangan Aplikasi Web**.
+Web portofolio pribadi bergaya Wikipedia sekaligus hub pengumpulan tugas mata kuliah **Pengembangan Aplikasi Web**.
 
 ## Live
-https://yusmanalidzar.me
+* **Portofolio Utama**: https://yusmanalidzar.me
+* **Katalog Tugas**: https://yusmanalidzar.me/tugas.html
+* **Aplikasi Tugas 6 (TypeScript + Vite)**: https://yusmanalidzar.me/tugas-6.html
 
 ## Stack Teknologi
 
-- **HTML5 (Semantik)**
-- **CSS (Vanilla)**
-- **Vercel** hosting & CI/CD otomatis dari GitHub
+- **Package Manager**: npm (`package.json`, `npm scripts`)
+- **Build Tool & Bundler**: Vite (Multi-Page Application)
+- **Bahasa**: TypeScript + HTML5 Semantik
+- **Styling**: Vanilla CSS (gaya Wikipedia Vector)
+- **Environment Config**: `.env` & `.env.example` (`VITE_APP_NAME`, `VITE_APP_VERSION`, `VITE_APP_AUTHOR`)
+- **Hosting**: Vercel (auto-deploy dari GitHub)
 
 ## Struktur Halaman
-| `index.html` | `/` atau `/index.html` | Profil diri / Biodata |
-| `tugas.html` | `/tugas.html` | Katalog seluruh tugas matkul |
 
-Oughey.
+| File | Rute | Keterangan |
+|---|---|---|
+| `index.html` | `/` atau `/index.html` | Profil diri / Biodata & Data Akademik |
+| `tugas.html` | `/tugas.html` | Katalog seluruh tugas matkul |
+| `tugas-6.html` | `/tugas-6.html` | Aplikasi Pengelola Daftar Tugas Kuliah (TypeScript + Vite) |
+
+## Menjalankan Secara Lokal
+
+```bash
+# 1. Install dependencies
+npm install
+
+# 2. Salin template environment variables
+cp .env.example .env
+
+# 3. Jalankan development server
+npm run dev
+
+# 4. Cek tipe TypeScript & build produksi
+npm run typecheck
+npm run build
+```
+
+## Dokumentasi Tugas per Minggu
+
+- [Tugas 1: Investigasi HTTP Request & Domain](./week-01/README.md)
+- [Tugas 6: Git, npm, TypeScript, Vite & Environment Variables](./week-06/README.md)
