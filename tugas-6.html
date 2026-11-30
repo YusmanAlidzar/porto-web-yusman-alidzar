@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tugas 6: Pengelola Tugas Kuliah (TS &amp; Vite) - Yusman Alidzar Abdulah</title>
+
+  <meta name="description"
+    content="Aplikasi Pengelola Daftar Tugas Kuliah menggunakan TypeScript, Vite, npm, dan Environment Variables.">
+  <link rel="icon" type="image/png" href="./assets/img/logo.png">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+  <header class="wiki-header">
+    <a href="./index.html" class="wiki-brand">
+      <img src="./assets/img/logo.png" alt="Logo Yusman Alidzar Abdulah" class="site-logo">
+      <div>
+        <div class="wiki-wordmark">YUSMANPEDIA</div>
+        <div class="wiki-tagline">Ensiklopedia Portofolio &amp; Tugas Pengembangan Aplikasi Web</div>
+      </div>
+    </a>
+    <div class="wiki-header-meta">
+      <span>Bahasa Indonesia</span>
+      <a href="https://github.com/YusmanAlidzar" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </header>
+
+  <div class="layout">
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar" aria-label="Main Navigation">
+      <div class="nav-section">Navigasi</div>
+      <a href="./index.html" class="nav-link">Halaman Utama (Profil)</a>
+      <a href="./tugas.html" class="nav-link">Katalog Tugas</a>
+      <a href="./tugas-6.html" class="nav-link active">Tugas 6 (TS &amp; Vite)</a>
+
+      <div class="nav-section">Kontak &amp; Pranala</div>
+      <a href="https://github.com/YusmanAlidzar" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      <a href="https://www.instagram.com/yusman_alidzar/" target="_blank" rel="noopener noreferrer"
+        class="nav-link">Instagram</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <div class="main-inner">
+
+        <div class="wiki-tabs" role="navigation" aria-label="Tab Halaman">
+          <div class="wiki-tab-group">
+            <a href="./index.html" class="wiki-tab">Artikel</a>
+            <a href="./tugas.html" class="wiki-tab">Katalog Tugas</a>
+            <a href="./tugas-6.html" class="wiki-tab active">Aplikasi Tugas 6</a>
+          </div>
+          <div class="wiki-tab-meta">TypeScript + Vite + .env</div>
+        </div>
+
+        <article>
+          <h1>Tugas 6: Aplikasi Pengelola Daftar Tugas Kuliah</h1>
+          <div class="site-sub">Dari Yusmanpedia, aplikasi interaktif dan dokumentasi teknis Pertemuan 6</div>
+
+        <section>
+          <!-- Infobox Konfigurasi & Ringkasan -->
+          <aside class="infobox" aria-label="Informasi Aplikasi">
+            <div class="infobox-title" id="env-app-name">Manajer Tugas Kuliah</div>
+            <div class="infobox-row">
+              <span class="infobox-label">Versi (.env)</span>
+              <span id="env-app-version">v1.0.0</span>
+            </div>
+            <div class="infobox-row">
+              <span class="infobox-label">Pembuat</span>
+              <span id="env-app-author">Yusman Alidzar Abdulah</span>
+            </div>
+            <div class="infobox-row">
+              <span class="infobox-label">Total Tugas</span>
+              <span id="stat-total">0</span>
+            </div>
+            <div class="infobox-row">
+              <span class="infobox-label">Belum Selesai</span>
+              <span id="stat-pending">0</span>
+            </div>
+            <div class="infobox-row">
+              <span class="infobox-label">Selesai</span>
+              <span id="stat-done">0</span>
+            </div>
+          </aside>
+
+          <p>
+            Halaman ini adalah implementasi <strong>Tugas Pertemuan 6</strong> mata kuliah Pengembangan Aplikasi Web.
+            Aplikasi sederhana ini digunakan untuk mencatat, mengedit, menghapus, dan memantau status penyelesaian
+            tugas kuliah menggunakan <strong>TypeScript</strong> dan <strong>Vite</strong>, dengan konfigurasi aplikasi
+            non-rahasia yang dimuat dari file <code>.env</code>.
+          </p>
+
+          <nav class="toc" aria-label="Daftar Isi">
+            <div class="toc-title">Daftar isi</div>
+            <ol>
+              <li><a href="#form-heading">Tambah / Edit Tugas Kuliah</a></li>
+              <li><a href="#daftar-tugas-section">Daftar Tugas Kuliah</a></li>
+              <li><a href="#penjelasan-teknis">Penjelasan Teknis (Git, npm, TS, Vite, .env)</a></li>
+            </ol>
+          </nav>
+        </section>
+
+        <!-- Form Tambah / Edit Tugas -->
+        <section>
+          <h2 id="form-heading">Tambah Tugas Kuliah Baru</h2>
+          <form id="task-form" class="task-form">
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="task-title">Judul Tugas</label>
+                <input type="text" id="task-title" required placeholder="Contoh: Laporan Pertemuan 6">
+              </div>
+              <div class="form-field">
+                <label for="task-course">Mata Kuliah</label>
+                <input type="text" id="task-course" required placeholder="Contoh: Pengembangan Aplikasi Web">
+              </div>
+              <div class="form-field">
+                <label for="task-deadline">Deadline</label>
+                <input type="date" id="task-deadline" required>
+              </div>
+              <div class="form-field">
+                <label for="task-sks">Bobot SKS</label>
+                <input type="number" id="task-sks" min="1" max="6" value="3" required>
+              </div>
+              <div class="form-field">
+                <label for="task-priority">Prioritas</label>
+                <select id="task-priority">
+                  <option value="rendah">Rendah</option>
+                  <option value="sedang" selected>Sedang</option>
+                  <option value="tinggi">Tinggi</option>
+                </select>
+              </div>
+              <div class="form-field form-checkbox">
+                <label>
+                  <input type="checkbox" id="task-important">
+                  Tandai sebagai tugas penting
+                </label>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button type="submit" id="submit-task-btn" class="btn-primary">Tambah Tugas</button>
+              <button type="button" id="cancel-edit-btn" class="btn-action" hidden>Batal Edit</button>
+            </div>
+          </form>
+        </section>
+
+        <!-- Daftar Tugas Kuliah -->
+        <section id="daftar-tugas-section">
+          <h2>Daftar Tugas Kuliah</h2>
+
+          <div id="filter-group" class="filter-group" role="group" aria-label="Filter status tugas">
+            <button type="button" class="filter-btn active" data-filter="semua">Semua</button>
+            <button type="button" class="filter-btn" data-filter="belum-selesai">Belum Selesai</button>
+            <button type="button" class="filter-btn" data-filter="selesai">Selesai</button>
+          </div>
+
+          <div class="table-responsive">
+            <table>
+              <thead>
+                <tr>
+                  <th>Tugas &amp; Mata Kuliah</th>
+                  <th>Deadline</th>
+                  <th>Status</th>
+                  <th>Aksi</th>
+                </tr>
+              </thead>
+              <tbody id="task-table-body"></tbody>
+            </table>
+          </div>
+          <p id="task-empty-state" class="empty-state" hidden>
+            Belum ada tugas pada kategori ini. Silakan tambahkan tugas baru melalui form di atas.
+          </p>
+        </section>
+
+        <!-- Penjelasan Singkat Teknologi -->
+        <section id="penjelasan-teknis" class="tech-article">
+          <h2>Penjelasan Teknis: Git, npm, TypeScript, Vite, dan Environment Variables</h2>
+
+          <h3>1. Git dan GitHub</h3>
+          <p>
+            <strong>Git</strong> adalah sistem kontrol versi terdistribusi untuk mencatat setiap perubahan kode melalui
+            <em>commit</em>, mengelola cabang pengembangan (<em>branch</em>), menggabungkan perubahan (<em>merge</em>),
+            dan menyelesaikan bentrokan kode (<em>merge conflict</em>). <strong>GitHub</strong> berfungsi sebagai
+            repository jarak jauh (<em>remote</em>) tempat melakukan <em>push</em>, <em>pull</em>, dan peninjauan kode
+            melalui <em>Pull Request</em> sebelum digabungkan ke branch utama.
+          </p>
+
+          <h3>2. npm (Node Package Manager)</h3>
+          <p>
+            <strong>npm</strong> mengelola package dan script proyek melalui <code>package.json</code>. Di dalamnya
+            terdapat <code>scripts</code> (seperti <code>dev</code>, <code>typecheck</code>, dan <code>build</code>),
+            pemisahan antara <code>dependencies</code> (dibutuhkan aplikasi saat berjalan) dan
+            <code>devDependencies</code> (alat bantu pengembangan seperti <code>vite</code> dan
+            <code>typescript</code>), serta aturan penomoran versi <strong>Semantic Versioning</strong>
+            (<code>MAJOR.MINOR.PATCH</code>).
+          </p>
+
+          <h3>3. TypeScript</h3>
+          <p>
+            <strong>TypeScript</strong> menambahkan pemeriksaan tipe statis di atas JavaScript agar kesalahan tipe data
+            terdeteksi sebelum kode dijalankan di browser. Pada aplikasi ini digunakan <em>primitive types</em>
+            (<code>string</code>, <code>number</code>, <code>boolean</code>), <em>array</em>
+            (<code>CourseTask[]</code>), <code>interface</code> (<code>CourseTask</code> dan <code>AppConfig</code>),
+            <code>type</code> alias dan <em>union type</em> (<code>TaskStatus</code>, <code>TaskFilter</code>,
+            <code>TaskPriority</code>), serta <em>generics</em> sederhana (<code>loadFromStorage&lt;T&gt;</code>,
+            <code>saveToStorage&lt;T&gt;</code>, dan <code>filterItems&lt;T&gt;</code>).
+          </p>
+
+          <h3>4. Vite dan Peran Compiler, Transpiler, serta Bundler</h3>
+          <p>
+            Browser tidak dapat langsung mengeksekusi file TypeScript (<code>.ts</code>), sehingga diperlukan alat
+            pembangun modern:
+          </p>
+          <ul>
+            <li>
+              <strong>Compiler / Type Checker (<code>tsc</code>)</strong>: memeriksa kebenaran tipe data di seluruh
+              kode TypeScript melalui perintah <code>tsc --noEmit</code> sebelum proses build.
+            </li>
+            <li>
+              <strong>Transpiler (esbuild di Vite)</strong>: menerjemahkan kode TypeScript menjadi JavaScript standar
+              yang dipahami oleh browser dengan sangat cepat saat pengembangan (<code>npm run dev</code>).
+            </li>
+            <li>
+              <strong>Bundler (Vite / Rollup saat <code>npm run build</code>)</strong>: menggabungkan seluruh modul
+              JavaScript, CSS, dan halaman HTML (<code>index.html</code>, <code>tugas.html</code>,
+              <code>tugas-6.html</code>) menjadi berkas produksi yang teroptimasi di folder <code>dist/</code>.
+            </li>
+          </ul>
+
+          <h3>5. Environment Variables (.env dan .env.example)</h3>
+          <p>
+            File <code>.env</code> menyimpan konfigurasi aplikasi yang terpisah dari kode sumber, sedangkan
+            <code>.env.example</code> menjadi contoh struktur variabel untuk pengembang lain. File <code>.env</code>
+            wajib dimasukkan ke <code>.gitignore</code> agar kredensial sensitif seperti password atau API key tidak
+            pernah terunggah ke GitHub. Di sisi client-side Vite, hanya variabel berawalan <code>VITE_</code> yang
+            bersifat non-rahasia (seperti nama aplikasi dan versi aplikasi) yang diekspos melalui
+            <code>import.meta.env</code>.
+          </p>
+        </section>
+
+          <div class="catlinks">
+            <strong>Kategori:</strong>
+            <a href="./tugas-6.html">Tugas Pertemuan 6</a> |
+            <a href="./tugas.html">TypeScript &amp; Vite</a> |
+            <a href="./index.html">Pengembangan Aplikasi Web</a>
+          </div>
+
+        </article>
+
+        <footer>
+          <p>2026 &copy; Yusman Alidzar Abdulah | Portofolio &amp; Tugas-tugas Pengembangan Aplikasi Web</p>
+        </footer>
+
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>
