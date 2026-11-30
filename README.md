@@ -46,4 +46,5 @@ npm run build
 ## Dokumentasi Tugas per Minggu
 
 - [Tugas 1: Investigasi HTTP Request & Domain](./week-01/README.md)
-- [Tugas 6: Git, npm, TypeScript, Vite & Environment Variables](./week-06/README.md)
+- [Tugas 6: Git, npm, TypeScript, Vite & Environment Variables](./week-06/README.md) ([PDF](./week-06/laporan-tugas-week-06.pdf))
+- [Tugas 7: Component-Based UI Development with React](./week-07/README.md) ([PDF](./week-07/laporan-tugas-week-07.pdf))

@@ -24,9 +24,10 @@ Aplikasi dibangun menggunakan **React**, **TypeScript**, dan **Vite** dengan tem
 
 ---
 
-## 3. Daftar Komponen React (8 Komponen, 7 File Terpisah)
+## 3. Daftar Komponen React (9 Komponen: 1 Root + 8 Komponen Anak)
 
-Seluruh komponen berada di folder `src/tugas7/components/`, masing-masing dalam file terpisah:
+Komponen root `App` berada di `src/tugas7/App.tsx`. Delapan komponen anak berada di
+`src/tugas7/components/`, masing-masing dalam file terpisah:
 
 | No | Komponen | File | Jenis | Peran |
 |----|----------|------|-------|-------|
@@ -40,7 +41,7 @@ Seluruh komponen berada di folder `src/tugas7/components/`, masing-masing dalam 
 | 8 | `ActionButton` | `ActionButton.tsx` | Reusable | Tombol aksi serbaguna (primary/secondary/danger, active state); menerima props `variant`, `active`, `onClick`, `children` |
 | 9 | `TagBadge` | `TagBadge.tsx` | Reusable | Badge/label serbaguna (neutral/success/warning); menerima props `label`, `tone` |
 
-> Total: **9 komponen** (termasuk `App`), **8 file komponen terpisah** di folder `components/`, dan 1 root di `App.tsx`.
+> Total: **9 komponen**, terdiri dari 1 root (`App`) dan 8 komponen anak di file terpisah.
 
 ---
 
@@ -178,23 +179,21 @@ tugas-7.html                     # Halaman HTML shell dengan <div id="root">
 
 ## 7. Screenshot Tampilan Aplikasi
 
-> **Catatan**: Screenshot akan ditambahkan setelah aplikasi berjalan online.
+Screenshot berikut menunjukkan aplikasi berjalan pada halaman `tugas-7.html`, termasuk profil,
+fitur interaktif keahlian dan proyek, serta penjelasan konsep React.
 
-<!-- Tambahkan screenshot di sini setelah deploy -->
-<!-- ![Tampilan utama Tugas 7](./01-tampilan-utama.jpg) -->
-<!-- ![Fitur keahlian dan filter](./02-fitur-keahlian.jpg) -->
-<!-- ![Fitur portofolio proyek](./03-fitur-proyek.jpg) -->
+![Tampilan aplikasi Tugas 7 - Website Profil Mahasiswa Interaktif](./01-tampilan-aplikasi.png)
 
 ---
 
 ## 8. Teknologi yang Digunakan
 
-| Teknologi | Versi | Peran |
-|-----------|-------|-------|
-| React | ^19.1.0 | Library UI berbasis komponen |
-| React DOM | ^19.1.0 | Rendering React ke DOM browser |
+| Teknologi | Rentang versi di `package.json` | Peran |
+|-----------|-----------------------------------|-------|
+| React | ^19.3.1 | Library UI berbasis komponen |
+| React DOM | ^19.3.0 | Rendering React ke DOM browser |
 | TypeScript | ^5.7.2 | Type safety dan developer experience |
-| Vite | ^6.4.6 | Dev server, bundler, dan HMR |
-| @vitejs/plugin-react | ^4.3.4 | JSX transform dan React Fast Refresh |
+| Vite | ^6.0.0 | Dev server, bundler, dan HMR |
+| @vitejs/plugin-react | ^4.7.0 | JSX transform dan React Fast Refresh |
 | Vanilla CSS | - | Styling tema Wikipedia Vector |
 | localStorage | Web API | Penyimpanan data persisten di browser |
